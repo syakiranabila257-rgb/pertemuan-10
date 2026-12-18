@@ -1,0 +1,235 @@
+
+/* MAROON LUXURY THEME */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f8f2f3;
+    color: #432632;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* JUDUL */
+
+h1 {
+    background: linear-gradient(120deg, #4b1026, #842d4a);
+    color: white;
+    padding: 30px 7%;
+    margin: 0 0 30px;
+    font-size: 30px;
+    letter-spacing: 1px;
+    border-bottom: 4px solid #c5a16b;
+}
+
+/* LINK DAN TOMBOL TAMBAH */
+
+body > p {
+    margin: 0 7% 25px;
+}
+
+a {
+    color: #701f38;
+    text-decoration: none;
+}
+
+body > p a {
+    display: inline-block;
+    background: #701f38;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+body > p a:hover {
+    background: #451020;
+}
+
+/* TABEL */
+
+table {
+    width: 86%;
+    margin: 0 auto 30px;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 25px rgba(75, 16, 38, 0.10);
+}
+
+th {
+    background: #701f38;
+    color: white;
+    padding: 16px 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+td {
+    padding: 14px 12px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #eee2e6;
+}
+
+tr:nth-child(even) {
+    background: #fcf6f8;
+}
+
+tr:hover {
+    background: #f5e7eb;
+}
+
+/* TOMBOL EDIT */
+
+td a {
+    display: inline-block;
+    background: #b28a4e;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+td a:hover {
+    background: #89652f;
+}
+
+/* FORM HAPUS */
+
+td form {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+/* TOMBOL */
+
+button {
+    background: #701f38;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #451020;
+}
+
+/* FORM TAMBAH DAN EDIT */
+
+body > form {
+    width: 86%;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #ead9df;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #701f38;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 18px;
+    border: 1px solid #d9c2ca;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #701f38;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    body {
+        padding-bottom: 20px;
+    }
+
+    table {
+        width: 96%;
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+
+    h1 {
+        font-size: 24px;
+        padding: 25px 4%;
+    }
+
+    body > form {
+        width: 92%;
+    }
+}
+
+
+/* PAGINATION - NAVIGASI HALAMAN */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.pagination a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 42px;
+    height: 42px;
+    padding: 0 14px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    color: #781d3b;
+    border: 1px solid #781d3b;
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(80, 20, 40, 0.08);
+}
+
+.pagination a:hover {
+    background: #781d3b;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(80, 20, 40, 0.2);
+}
+
+.pagination a.active {
+    background: #b58b4c;
+    color: white;
+    border-color: #b58b4c;
+    box-shadow: 0 4px 10px rgba(181, 139, 76, 0.3);
+}
